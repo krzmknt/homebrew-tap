@@ -1,8 +1,8 @@
 class Mmt < Formula
   desc "TUI for controlling macOS Music.app with keyboard"
   homepage "https://github.com/krzmknt/macos-music-tui"
-  url "https://github.com/krzmknt/macos-music-tui/releases/download/v0.1.1/mmt-0.1.1-darwin-arm64.tar.gz"
-  sha256 "e1414287f359f766c1db6f49e59eb87abaa296b0fe5bea1a5165b1e338bc5689"
+  url "https://github.com/krzmknt/macos-music-tui/releases/download/v0.1.0/mmt-0.1.0-darwin-arm64.tar.gz"
+  sha256 "69f35327e796501f1b48882bedcdb200b4c24857f6f9b97e1eb4bafca8d2a16d"
   license "MIT"
 
   def install
